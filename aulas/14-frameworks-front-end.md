@@ -32,8 +32,8 @@ Um **framework front-end** é um conjunto de ferramentas, bibliotecas e convenç
 | Ex.: Angular, Vue | Ex.: React, jQuery |
 
 💡 **Exemplo prático:**  
-- **Biblioteca (React)**: você chama `ReactDOM.render()` quando quiser.  
-- **Framework (Angular)**: decide quando renderizar os componentes.
+- **Biblioteca (React)**: você define o ponto de montagem com `createRoot(...).render(...)` e escolhe as bibliotecas complementares.  
+- **Framework (Angular)**: fornece a estrutura completa e decide quando renderizar os componentes.
 
 ---
 
@@ -125,23 +125,23 @@ Baseia-se em **componentes reutilizáveis** e no **Virtual DOM**, permitindo apl
 
 ## ⚡ Criando um Projeto React
 
-Use o comando oficial:
+Atualmente, a documentação oficial do React recomenda iniciar projetos SPA com **Vite** (ou frameworks full-stack como Next.js), já que o antigo `create-react-app` foi descontinuado:
+
 ```bash
-npx create-react-app meu-projeto-react
+npm create vite@latest meu-projeto-react -- --template react
 cd meu-projeto-react
-npm start
+npm install
+npm run dev
 ```
 
 ### Estrutura do Projeto
 - `node_modules`: pacotes instalados.
-- `public`: HTML e arquivos estáticos.
-- `src`: código React.
+- `public`: arquivos estáticos servidos diretamente.
+- `src`: código React (`main.jsx`, `App.jsx`, `App.css`, `index.css`).
+- `index.html`: página HTML principal na raiz do projeto.
 - `.gitignore`: arquivos e pastas a serem ignorados pelo Git.
 - `package.json` e `package-lock.json`: informações e dependências do projeto.
-- `index.js`: ponto de entrada, renderiza o App no DOM.
-- `App.js`: componente raiz.
-- `App.css`: estilos do App.
-- `index.css`: estilos globais.
+- `vite.config.js`: configuração do bundler Vite.
 
 ---
 
@@ -168,7 +168,7 @@ Crie um **projeto React** com um cabeçalho listando:
 2. Faça deploy no **Vercel**, conectando o repositório.  
 3. Documente a escolha de estilização e os elementos criados.  
 4. Inclua prints, links do repositório no GitHub e do site no Vercel.  
-5. Envie o documento final no **CANVAS**.
+5. Entregue o documento final conforme orientação do professor responsável.
 
 ---
 
@@ -216,7 +216,7 @@ Crie um **projeto React** com um cabeçalho listando:
 
 ### Links Úteis
 - [Documentação React](https://react.dev/)
-- [Documentação Angular](https://angular.io/)
+- [Documentação Angular](https://angular.dev/)
 - [Documentação Vue.js](https://vuejs.org/)
 - [Guia de Acessibilidade Web](https://www.w3.org/WAI/test-evaluate/)
 

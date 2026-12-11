@@ -158,7 +158,7 @@ Usuário → Controller → Model → Banco → View
 
 ### 📚 Dica
 
-👉 MVC = separação de responsabilidades (cai muito em prova)
+👉 MVC = separação de responsabilidades (conceito fundamental)
 
 ---
 
@@ -364,7 +364,7 @@ Inclui:
 
 ### 📚 Dica
 
-👉 Segurança cai MUITO em prova
+👉 Segurança é um tema central em qualquer aplicação web
 
 ---
 

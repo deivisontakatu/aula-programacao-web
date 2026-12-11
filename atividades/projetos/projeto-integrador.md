@@ -354,7 +354,7 @@ A avaliação do projeto considerará tanto o processo de desenvolvimento quanto
 | Resultados e validação | 20% | Não há evidências de testes ou os resultados não são analisados. | Os resultados são apresentados, mas sem análise suficiente em relação aos objetivos. | Os resultados são analisados criticamente, com evidências, critérios de validação e discussão das limitações. |
 | Reflexão sobre aprendizagens e processo | 10% | A reflexão sobre desafios, soluções e aprendizados é ausente ou superficial. | A reflexão existe, mas não aborda suficientemente o processo. | A reflexão é estruturada e analisa desafios, soluções e aprendizados adquiridos. |
 
-**Observação:** os pesos acima reproduzem a distribuição dos critérios dos instrumentos de avaliação fornecidos para a disciplina. A forma de conversão dos resultados em nota final e a distribuição entre etapas avaliativas deverão seguir as orientações do docente.
+**Observação:** os pesos acima representam uma **sugestão adaptável** de distribuição dos critérios avaliativos para o projeto. A forma de conversão dos resultados em nota final e a distribuição entre etapas avaliativas podem ser ajustadas conforme o planejamento da disciplina e as orientações do professor responsável.
 
 ---
 

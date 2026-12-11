@@ -167,7 +167,7 @@ Deploy é o processo de **publicar uma aplicação** para torná-la acessível a
 2. Versione o código com **Git**, usando **tags** para marcar versões estáveis.  
 3. Realize o **deploy no Vercel**, conectando o repositório.  
 4. Documente o processo com prints e links (GitHub e Vercel).  
-5. Envie o documento final no **CANVAS**.
+5. Entregue o documento final conforme orientação do professor responsável.
 
 ---
 
